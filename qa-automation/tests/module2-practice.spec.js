@@ -65,19 +65,19 @@ test('перебір email через continue і break', async () => {
       continue;
     }
 
-    checksPassed++;
-
-    console.log(checksPassed, email);
-
     if (email === 'another@example.com') {
       console.log('Знайдено потрібний email, завершуємо перебір');
       break;
     }
+
+    checksPassed++;
+
+    console.log(checksPassed, email);
   }
 
   console.log('checksPassed:', checksPassed);
 
-  expect(checksPassed).toBe(5);
+  expect(checksPassed).toBe(4);
 
   // Додатковий сценарій для адрес без @ або без домену.
   let invalidEmail = '';
