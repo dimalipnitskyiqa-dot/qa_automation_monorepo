@@ -56,7 +56,7 @@ test('перебір email через continue і break', async () => {
 
   testEmails.push('another@example.com', 'after@example.com');
 
-  // Використовуємо let, бо на кожній перевірці значення лічильника змінюється.
+  // Рахуємо лише непорожні адреси до break, без адреси зупинки.
   let checksPassed = 0;
 
   for (const email of testEmails) {
